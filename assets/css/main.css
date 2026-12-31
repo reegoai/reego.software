@@ -234,6 +234,27 @@ ol li {
   opacity: 0.88;
 }
 
+.contact-cta-handle {
+  text-transform: none;
+}
+
+/* WhatsApp and Telegram marks, which the line-icons font doesn't have */
+.brand-icon {
+  width: 1em;
+  height: 1em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vertical-align: -0.125em;
+}
+
+.contact-cta .brand-icon {
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
 .contact-cta-primary .contact-cta-hint {
   color: rgba(255, 255, 255, 0.92);
 }
@@ -426,6 +447,14 @@ button:focus {
 
 .social-icon .linkedin:hover {
   background: #1260A2;
+}
+
+.social-icon .whatsapp:hover {
+  background: #25D366;
+}
+
+.social-icon .telegram:hover {
+  background: #229ED9;
 }
 
 .social-icon .google:hover {
